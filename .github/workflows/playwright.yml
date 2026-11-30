@@ -1,11 +1,12 @@
 name: Playwright Tests
+run-name: ${{ github.ref_name }} - ${{ github.event.head_commit.message }}
 on:
   push:
     branches: [ main, master ]
   pull_request:
     branches: [ main, master ]
   schedule:
-    - cron: "0 21 * * 1-5"
+    - cron: "25 21 * * 1-5"
 
 jobs:
   test:
