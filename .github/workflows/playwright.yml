@@ -5,7 +5,7 @@ on:
   pull_request:
     branches: [ main, master ]
   schedule:
-    cron:"00 21 **1-5" //This means schedule run on every day mon-fri at 9 pm.//
+    cron:"00 21 **1-5" 
 
 jobs:
   test:
