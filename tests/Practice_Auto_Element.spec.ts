@@ -39,7 +39,5 @@ import { FormPage } from "../pages/FormPage";
      await expect(form.filehint).toContainText(`Selected: ${formData.filename}`);
      console.log("Correct file is uploaded")
     
-
   })
 
-  test()
